@@ -30,4 +30,4 @@
 - Desktop hero/form screenshot - PASS
 - Mobile hero/form screenshot - PASS
 - Gallery crop/movement screenshot - PASS
-- GitHub Pages deployment and live checks - pending
+- GitHub Pages deployment and live checks - PASS
