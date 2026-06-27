@@ -24,10 +24,11 @@
 - `npm run build:github` - PASS
 - `.nojekyll` added to static export - PASS
 - Forbidden phrase/template scan - PASS
-- One H1 / one primary form / Google Maps iframe present - PASS
+- One H1 / one primary form / no embedded Google map by design - PASS
 - No fake email or testimonial cards - PASS
 - Image dimension check - PASS
 - Desktop hero/form screenshot - PASS
 - Mobile hero/form screenshot - PASS
 - Gallery crop/movement screenshot - PASS
-- GitHub Pages deployment and live checks - PASS
+- Generated hero background recorded as atmosphere only - PASS
+- GitHub Pages deployment and live checks - pending

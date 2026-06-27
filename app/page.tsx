@@ -32,7 +32,6 @@ const phoneHref = "tel:+14127586665";
 const address = "592 Windy Hill Dr, Plum, PA 15239";
 const facebookUrl = "https://www.facebook.com/people/Rob-McClure-Remodeling/100063917894212/";
 const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Rob%20McClure%20Remodeling%20592%20Windy%20Hill%20Dr%20Plum%20PA%2015239";
-const mapEmbedUrl = "https://www.google.com/maps?q=Rob%20McClure%20Remodeling%20592%20Windy%20Hill%20Dr%20Plum%20PA%2015239&output=embed";
 
 const services = [
   {
@@ -204,7 +203,6 @@ export default function Page() {
     },
     areaServed: ["Plum", "Pittsburgh", "Allegheny County"],
     url: "https://deanooooooooo.github.io/rob-mcclure-remodeling/",
-    hasMap: mapsUrl,
     sameAs: [facebookUrl],
     description: "Kitchen and bath remodeling contractor in Plum, PA.",
   };
@@ -239,8 +237,10 @@ export default function Page() {
 
       <section id="top" className="relative flex min-h-screen items-center overflow-hidden bg-[#171512] px-4 pb-14 pt-28 text-white sm:px-8 lg:pt-24">
         <motion.div className="absolute inset-0" style={{ y: heroY }}>
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,#171512_0%,#2b241c_52%,#59452e_100%)]" />
-          <div className="absolute inset-0 opacity-35 [background-image:linear-gradient(rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.05)_1px,transparent_1px)] [background-size:42px_42px]" />
+          <Image src={assets("remodel-hero-bg.png")} alt="Warm kitchen and bath remodeling background" fill sizes="100vw" priority className="object-cover opacity-74" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(23,21,18,0.98)_0%,rgba(23,21,18,0.82)_44%,rgba(23,21,18,0.34)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(0deg,rgba(23,21,18,0.74)_0%,rgba(23,21,18,0.12)_42%,rgba(23,21,18,0.52)_100%)]" />
+          <div className="absolute inset-0 opacity-25 [background-image:linear-gradient(rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.05)_1px,transparent_1px)] [background-size:42px_42px]" />
         </motion.div>
         <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-8 lg:grid-cols-[0.9fr_0.86fr] xl:gap-12">
           <Reveal>
@@ -389,17 +389,14 @@ export default function Page() {
             <p className="mt-7 flex items-center gap-2 text-base font-bold text-[#5e564c]"><Clock3 size={20} /> Call directly to discuss project scope and availability.</p>
           </div>
           <div className="relative min-h-[420px] overflow-hidden bg-[#171512]">
-            <iframe
-              title="Rob McClure Remodeling Google Maps listing"
-              src={mapEmbedUrl}
-              className="absolute inset-0 h-full w-full border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#171512]/92 via-[#171512]/36 to-transparent p-6 text-white sm:p-8">
-              <p className="text-sm font-black uppercase text-amber-200">Google Maps</p>
-              <p className="mt-2 max-w-xl text-2xl font-black leading-tight">Use the map for the listed Plum address and local route check.</p>
+            <Image src={assets("remodel-hero-bg.png")} alt="Kitchen and bath remodeling interior background" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover opacity-82" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#171512]/92 via-[#171512]/48 to-[#171512]/14" />
+            <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-8">
+              <p className="text-sm font-black uppercase text-amber-200">Location</p>
+              <p className="mt-2 max-w-xl text-2xl font-black leading-tight">Listed in Plum, PA. Use the address link for directions instead of an embedded map.</p>
+              <a href={mapsUrl} target="_blank" rel="noreferrer" className="mt-5 inline-flex min-h-12 items-center gap-2 rounded-xl bg-amber-200 px-5 py-3 text-sm font-black text-[#171512] transition hover:bg-white">
+                <MapPin size={18} /> Open address in Google Maps
+              </a>
             </div>
           </div>
         </div>
